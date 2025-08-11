@@ -1,16 +1,37 @@
-# hidden_treasures
+# 📱 HiddenTreasures
 
-A new Flutter project.
+**HiddenTreasures** is a cross-platform mobile application designed to help tourists and locals discover **landmarks, restaurants, and transportation options** based on their budget.  
+Currently developed as a **training project**, with plans to expand into a **full-featured tourism guide**.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Features (Training Version)
+- 🗺️ Discover nearby landmarks
+- 🍽️ Find budget-friendly restaurants
+- 🚆 View available transportation options
+- 🎯 Easy-to-use interface
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🚀 Upcoming Full Project Features
+- 📍 Advanced search with filters (price, distance, type)
+- 🌍 Multi-language support
+- 🔄 Real-time recommendations
+- 📌 Saved favorites & trip planning
+- 🗺️ Interactive maps
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🏛️ Egypt-Focused Experience
+This version highlights **Egypt’s most iconic sites** such as:
+- The Great Sphinx
+- Pyramids of Giza
+- Nile River attractions
+- Hidden local gems
+
+---
+
+## 📥 Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Mohamed-Ayman28/HiddenTreasures.git
